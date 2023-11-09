@@ -1,0 +1,1 @@
+Right now, it has the basic functionality to create a post, signup and login. Users stay logged in. It renders the pages, without styles, but the pages are there. At the moment, when visiting a profile is renders all the posts of the user. Still missing functionality to follow and unfollow people and like and comment posts
