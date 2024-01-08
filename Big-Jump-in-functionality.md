@@ -1,0 +1,1 @@
+I forgot to update the wiki, but now any user is able to follow, unfollow users, people can have private and public profiles. There are in-app notifications, whenever a user receives a follow request, a new like, a comment or someone started following the user, the user will receive an in-app notification. The notifications work with Server-Sent-Events.
